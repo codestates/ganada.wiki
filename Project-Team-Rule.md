@@ -61,29 +61,58 @@ Type | Description | Alert
 - ESLint
 ```
 module.exports = {
-  env: {
-    browser: true,
-    es6: true,
-    node: true,
+  parser: '@typescript-eslint/parser',
+  plugins: ['@typescript-eslint', 'prettier'],
+  extends: [
+    'airbnb', // or airbnb-base
+    'plugin:react/recommended',
+    'plugin:jsx-a11y/recommended',
+    'plugin:import/errors', 
+    'plugin:import/warnings', 
+    'plugin:@typescript-eslint/recommended',
+    'plugin:prettier/recommended',
+  ],
+  rules: {
+    'linebreak-style': 0,
+    'import/prefer-default-export': 0,
+    'import/extensions': 0,
+    'no-use-before-define': 0,
+    'import/no-unresolved': 0,
+    'react/react-in-jsx-scope': 0,
+    'import/no-extraneous-dependencies': 0,
+    'no-shadow': 0,
+    'react/prop-types': 0,
+    'react/jsx-filename-extension': [
+      2,
+      { extensions: ['.js', '.jsx', '.ts', '.tsx'] },
+    ],
+    'jsx-a11y/no-noninteractive-element-interactions': 0,
+    '@typescript-eslint/explicit-module-boundary-types': 0,
   },
-  extends:['airbnb','prettier/react', 'eslint:recommended','plugin:prettier/recommended'],
-  rules:{
-    'react/jsx-filename-extension': 
-    ['error', { 'extensions': [".js", ".jsx"] }],
-  }
+  settings: {
+    'import/resolver': {
+      node: {
+        extensions: ['.js', '.jsx', '.ts', '.tsx'],
+      },
+    },
+  },
 };
 ```
 
 - Prettier
 ```
-module.exports = {
-    singleQuote: true,
-    semi: true,
-    useTabs: true,
-    trailingComma: 'all',
-    printWidth: 80,
-    arrowParens: 'always',
-};
+{
+    "singleQuote": true, 
+    "semi": true,
+    "useTabs": false,
+    "tabWidth": 2,
+    "trailingComma": "all",
+    "printWidth": 80,
+    "arrowParens": "always",
+    "orderedImports": true,
+    "bracketSpacing": true,
+    "jsxBracketSameLine": false
+  }
 ```
 
 ***
@@ -95,8 +124,6 @@ main| main | 가장 최신의 배포된 버전
 dev| dev | Release 계획에 따라 기본 브랜치로 지정합니다.
 feature | feature/이슈번호-이름 | dev 병합 전 사용하기
 hotfix | hotfix/이슈번호 | 메인 병합에 사용, merge 전 반드시 팀원과 협의하기
-
-![BNF](https://user-images.githubusercontent.com/75208878/161593376-da9b36bb-2c0d-48e6-8f43-6da528bbcad6.jpeg)
 
 ***
 
