@@ -1,0 +1,3 @@
+- ### Client: S3
+- ### Server: EC2
+- ### Database: RDS
