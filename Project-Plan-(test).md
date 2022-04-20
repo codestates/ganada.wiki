@@ -38,11 +38,6 @@
 - 실시간 채팅 기능
 - 다크 모드
 
-## DB Schema (수정 예정)
-![GameStates (5)](https://user-images.githubusercontent.com/43470398/162812918-c4596266-8a0a-4b4a-8786-6104d197655d.png)
-
-
-
 ***
 
 ## API (수정 예정)
