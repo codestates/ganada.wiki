@@ -38,16 +38,3 @@
 - 실시간 채팅 기능
 - 다크 모드
 
-***
-
-## Architectural Diagram (수정 예정)
-![awschecklist1-1024x576](https://user-images.githubusercontent.com/75208878/161597642-34ef95ec-51f4-416f-a331-c83f3dd9fd4c.png)
-
-
-***
-
-## Deploy <br/>
-- Client: S3 <br/>
-- Server: EC2 <br/>
-- Database: RDS <br/>
-
