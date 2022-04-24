@@ -1,5 +1,5 @@
 :speech_balloon: Ganada-Project
-- About
+- [About](https://github.com/codestates/ganada/wiki/Home)
 - Team
 - Team Rule
 
