@@ -122,17 +122,17 @@ module.exports = {
 ## Branch Name Rule
 Type | Description | Alert
 ----- | ----- | -----
-main| main | 가장 최신의 배포된 버전
+main| main | 가장 최신의 배포된 버전입니다.
 dev| dev | Release 계획에 따라 기본 브랜치로 지정합니다.
-feature | feature/이슈번호-이름 | dev 병합 전 사용하기
-hotfix | hotfix/이슈번호 | 메인 병합에 사용, merge 전 반드시 팀원과 협의하기
+feature | feature/이슈번호-이름 | dev 병합 전 사용합니다.
+hotfix | hotfix/이슈번호 | 메인 병합에 사용, merge 전 반드시 팀원과 협의합니다.
 
 ***
 
 ## Pull Request Rule <br/>
-* 불필요한 PR 금지, PR Time: 21:00 <br/>
+* 불필요한 PR 금지합니다. Compulsory PR Time: 21:00 <br/>
 
-* 줄바꿈과 같은 사소한 변경사항도 반드리 리뷰를 체크하고, comment를 작성 <br/>
+* 줄바꿈과 같은 사소한 변경사항도 반드리 리뷰를 체크하고, comment를 작성합니다. <br/>
 
 * 작업 중, PR 필요한 경우 팀원에게 리뷰 요청을 부탁 드립니다. <br/>
 
