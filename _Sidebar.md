@@ -4,7 +4,7 @@
 - [Team Rule](https://github.com/codestates/ganada/wiki/Project-Team-Rule)
 
 :thought_balloon: Software Requirement
-- Requirement
+- [Requirement](https://github.com/codestates/ganada/wiki/Project-Requirement)
 - FlowChart
 - [Wireframe](https://github.com/codestates/ganada/wiki/Project-Wireframe)
 - Prototype
