@@ -1,4 +1,4 @@
-## Member
+## :love_letter: Member
 - `김도형 (팀원)` <br/>
   - GitHub: [김도형](https://github.com/kdobro92) <br/>
   - Position: Front-End <br/>
