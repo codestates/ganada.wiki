@@ -1,7 +1,7 @@
 :speech_balloon: Ganada-Project
 - [About](https://github.com/codestates/ganada/wiki/Home)
 - [Team](https://github.com/codestates/ganada/wiki/Project-Team-Intro)
-- Team Rule
+- [Team Rule](https://github.com/codestates/ganada/wiki/Project-Team-Rule)
 
 :thought_balloon: Software Requirement
 - Requirement
