@@ -9,4 +9,4 @@
 - [Wireframe](https://github.com/codestates/ganada/wiki/Project-Wireframe)
 - Prototype
 - DB Schema
-- API Docs
+- [API Docs](https://github.com/codestates/ganada/wiki/Project-API)
