@@ -135,7 +135,7 @@ hotfix | hotfix/이슈번호 | 메인 병합에 사용, merge 전 반드시 팀�
 ## Pull Request Rule <br/>
 * 불필요한 PR 금지합니다. Compulsory PR Time: 21:00 <br/>
 
-* 줄바꿈과 같은 사소한 변경사항도 반드리 리뷰를 체크하고, comment를 작성합니다. <br/>
+* 줄 바꿈과 같은 사소한 변경 사항도 반드시 리뷰를 체크하고, comment를 작성합니다. <br/>
 
 * 작업 중, PR 필요한 경우 팀원에게 리뷰 요청을 부탁합니다. <br/>
 
