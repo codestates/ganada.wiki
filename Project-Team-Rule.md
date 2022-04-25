@@ -36,7 +36,16 @@
 ## Version Rule
 - Node (v16.14.2)
 - NPM (8.5.0)
-- 기타 버전 적용 예정입니다.
+- React (18.0.0)
+- react-router-dom (6.3.0)
+- sass (7.0.1)
+- dotenv (16.0.0)
+- prettier (2.6.2)
+- eslint (8.13.0)
+- redux (4.2.0)
+- Nodemailer (6.7.3)
+기타 추가 예정입니다.
+
 
 ***
 
