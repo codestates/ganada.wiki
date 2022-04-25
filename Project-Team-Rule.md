@@ -43,7 +43,7 @@
 - prettier (2.6.2)
 - eslint (8.13.0)
 - redux (4.2.0)
-- Nodemailer (6.7.3)
+- Nodemailer (6.7.3)<br/>
 기타 추가 예정입니다.
 
 
