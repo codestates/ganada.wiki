@@ -5,9 +5,7 @@
 
 :thought_balloon: Software Requirement
 - [Requirement](https://github.com/codestates/ganada/wiki/Project-Requirement)
-- FlowChart
 - [Wireframe](https://github.com/codestates/ganada/wiki/Project-Wireframe)
-- Prototype
 - [DB Schema](https://github.com/codestates/ganada/wiki/Project-DB-Schema)
 - [API Docs](https://github.com/codestates/ganada/wiki/Project-API)
 - [Architecture](https://github.com/codestates/ganada/wiki/Project-Architecture)
