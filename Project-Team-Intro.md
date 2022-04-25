@@ -30,7 +30,7 @@ Ganada는 "**가장 나 다운 모습**"의 줄임말로, 본인의 아이덴티
   - GitHub: [김유정](https://github.com/choboeyo) <br/>
   - Position: Front-End <br/>
   - Stack: JavaScript, React, SCSS <br/>
-  - Email: choboeyo@gmail.com
+  - Email: dbwjdrkddls1@gmail.com
 
 - `이국진 (팀장)` <br/>
   - GitHub: [이국진](https://github.com/cptkuk91) <br/>
