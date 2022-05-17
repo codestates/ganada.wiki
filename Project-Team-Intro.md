@@ -17,19 +17,19 @@ Ganada는 "**가장 나 다운 모습**"의 줄임말로, 본인의 아이덴티
 - `김도형 (팀원)` <br/>
   - GitHub: [김도형](https://github.com/kdobro92) <br/>
   - Position: Front-End <br/>
-  - Stack: JavaScript, React, SCSS <br/>  
+  - Stack: JavaScript, React, SCSS, Redux <br/>  
   - Email: kdobro92@gmail.com
 
 - `김세현 (팀원)` <br/>
   - GitHub: [김세현](https://github.com/tpgus) <br/>
   - Position: Front-End <br/>
-  - Stack: JavaScript, React, SCSS <br/>
+  - Stack: JavaScript, React, SCSS, Redux <br/>
   - Email: wkaaksqh758@naver.com
   
 - `김유정 (팀원)` <br/>
   - GitHub: [김유정](https://github.com/choboeyo) <br/>
   - Position: Front-End <br/>
-  - Stack: JavaScript, React, SCSS <br/>
+  - Stack: JavaScript, React, SCSS, Redux, Socket.io <br/>
   - Email: dbwjdrkddls1@gmail.com
 
 - `이국진 (팀장)` <br/>
